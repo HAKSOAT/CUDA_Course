@@ -1,0 +1,38 @@
+# CUDA/C++ build products
+*.o
+*.obj
+*.exe
+**/build/
+**/bin/
+
+# Extensionless executables produced by the current examples
+/readingmetrics
+/vectoradd
+/Section004/02vectoradd
+/Section007/a
+/Section007/b
+/Section007/nodivergence
+/Section007/withdivergence
+/Section008/test2
+/Section010/02
+/Section010/03
+/Section010/naive
+/Section011/cublass
+/Section011/naive
+/Section011/tensor
+/Section011/tensor2
+/Section011/test/01_naive
+/Section011/test/02_wmma
+/Section011/test/03_cutlass
+/Section011/test/04_cublass
+
+# Nsight profiling captures and generated logs
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.log
+
+# Local caches and temporary Office files
+__pycache__/
+*.py[cod]
+~$*
