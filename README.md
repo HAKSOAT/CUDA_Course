@@ -10,7 +10,9 @@ The folder numbers are legacy repository labels, not a reliable index of the cur
 
 | Course topic | Start here |
 | --- | --- |
-| CUDA introduction, warp IDs, and vector addition | [`Section003/`](Section003/), [`Section004/`](Section004/), [`Section005/project_vector_addition.cu`](Section005/project_vector_addition.cu) |
+| CUDA introduction: threads and blocks | [`Section003/hello_world_threads_blocks.cu`](Section003/hello_world_threads_blocks.cu) |
+| CUDA introduction: warp IDs | [`Section003/hello_world_warp_ids.cu`](Section003/hello_world_warp_ids.cu) |
+| Vector addition | [`Section003/vector_add.cu`](Section003/vector_add.cu), [`Section004/`](Section004/), [`Section005/project_vector_addition.cu`](Section005/project_vector_addition.cu) |
 | Device properties and maximum warps per SM | [`Section004/device_properties.cu`](Section004/device_properties.cu), [`Section004/max_warps_per_sm.cu`](Section004/max_warps_per_sm.cu) |
 | Vector-add profiling and performance analysis | [`Section005/`](Section005/) — Nsight scripts, block-size examples, graphs, and the performance-analysis slides |
 | 2D indexing and matrix addition | [`Section006/`](Section006/) |
